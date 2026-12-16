@@ -10,6 +10,10 @@ Download [Nicotine.ipa](https://github.com/Stefannnn1234/Nicotine-Remote/raw/mai
 and sideload it with the tool you normally use, such as AltStore or Sideloadly.
 It needs iOS 15 or later. On iOS 26 it uses Apple's Liquid Glass design.
 
+**The app isn't signed, so you have to sign it yourself.** AltStore and Sideloadly do this with your Apple ID.
+With a free Apple ID the signature lasts 7 days, so you need to sign it again every week.
+With a paid Apple Developer account it lasts up to a year.
+
 ## First start
 
 1. Connect your iPhone to the same Wi-Fi network as your pods.
