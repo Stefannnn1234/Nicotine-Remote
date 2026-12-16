@@ -10,7 +10,12 @@ It talks to each pod over your local network.
 - Room editor: left, right, center, surround
 - Live meters, Wi-Fi, boot sound, backup and restore, logs, terminal
 
-## Building
+## Install
+
+Download [Nicotine.ipa](https://github.com/Stefannnn1234/Nicotine-Remote/raw/main/Nicotine.ipa) and sideload it. No building needed.
+It needs iOS 15 or later.
+
+## Building from source (optional)
 
 Builds on Linux with clang, lld, Python 3 with Pillow and an iPhoneOS 26.2 SDK.
 Run `IOS_SDK=/path/to/iPhoneOS26.2.sdk python3 ios/build.py`, then sideload `ios/Nicotine.ipa`.
