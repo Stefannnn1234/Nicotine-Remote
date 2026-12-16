@@ -35,3 +35,17 @@ It needs iOS 15 or later. On iOS 26 it uses Apple's Liquid Glass design.
 - Pods running Nicotine have no login, so anyone on the same network can control them.
   Don't expose them to the internet.
 - Settings backups contain your Wi-Fi password. Keep them private.
+
+## Credits
+
+[Nicotine](https://github.com/UnbendableStraw/HomePod-Hospital) is made by Nic.
+This app is only a remote for it and wouldn't exist without his work.
+Get Nicotine from [his repo, HomePod Hospital](https://github.com/UnbendableStraw/HomePod-Hospital).
+
+## Disclaimer
+
+This project is not affiliated with, endorsed by or sponsored by Apple Inc. Apple, HomePod, iPhone,
+iOS, AirPlay and Liquid Glass are trademarks of Apple Inc.
+
+Nicotine is unofficial firmware. Modifying a HomePod can void its warranty or leave it unusable.
+The app is provided as is, without any warranty, and you use it at your own risk.
